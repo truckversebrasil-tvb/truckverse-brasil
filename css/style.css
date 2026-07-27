@@ -1,1 +1,135 @@
-/* TruckVerse Brasil */
+/* ==================================================
+   TRUCKVERSE BRASIL - STYLE.CSS v1.0
+================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0B0D12;
+    color:#FFFFFF;
+    font-family:Arial,Helvetica,sans-serif;
+    line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+    background:#111827;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #222;
+    position:sticky;
+    top:0;
+    z-index:999;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+    color:#FF9800;
+}
+
+.logo span{
+    color:#FFFFFF;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    color:#FFFFFF;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#FF9800;
+}
+
+/* HERO */
+
+.hero{
+    min-height:85vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:80px 8%;
+    background:linear-gradient(180deg,#111827,#0B0D12);
+}
+
+.hero h1{
+    font-size:58px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:900px;
+    font-size:22px;
+    color:#C9C9C9;
+}
+
+.botao{
+    display:inline-block;
+    margin-top:40px;
+    background:#FF9800;
+    color:#111;
+    padding:18px 42px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.botao:hover{
+    transform:translateY(-4px);
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:70px 8%;
+}
+
+.card{
+    background:#161B22;
+    border:1px solid #252A34;
+    border-radius:14px;
+    padding:30px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    border-color:#FF9800;
+}
+
+.card h2{
+    color:#FF9800;
+    margin-bottom:15px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111827;
+    padding:40px;
+    text-align:center;
+    color:#9CA3AF;
+}
